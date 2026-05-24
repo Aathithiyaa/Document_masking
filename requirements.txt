@@ -1,0 +1,10 @@
+spacy
+presidio-analyzer
+presidio-anonymizer
+PyMuPDF
+pdfplumber
+python-docx
+pandas
+numpy
+openpyxl
+tqdm
